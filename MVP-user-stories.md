@@ -13,3 +13,7 @@
 ##Comments
 * As a user, I want to be able to comment on questions/answers.
 * As a creator, I want to be able to respond to comments on my questions/answers.
+
+##Miscellaneous
+* As a creator, I want to create custom urls and permalinks.
+* As a user, I want a mobile option to this app.
