@@ -1,7 +1,20 @@
-Welcome to the FAQrator wiki!
+## FAQrator Wiki
 
-Our group statements are the pages to the right over there.
+### Group Norms
+* [[Group Expectations]]
+* [[Stand Ups]]
+* [[Github Expectations and Workflows]]
 
+### Project Design Documents
+* [[MVP User Stories]]
+* [[Icebox User Stories]]
+* [[Sample App Flow]]
+
+### Resources
+* [[New Tech Resources]]
+* [[Gem List]]
+
+---
 Our awesome team consists of:
 * Henry Firth -- [Github](https://github.com/H12)
 * Lola Adekunle -- [Github](https://github.com/ac-adekunle)
