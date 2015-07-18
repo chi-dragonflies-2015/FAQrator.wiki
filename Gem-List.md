@@ -9,6 +9,8 @@
 
 [gem 'coveralls', require: false](https://github.com/lemurheavy/coveralls-ruby)
 
+#### Friendly ID Gem for to create pretty URLs 
+[gem "friendly_id", "~> 5.0.1"](https://github.com/norman/friendly_id)
 
 #### Materialize Gem for css/display stuff
 [gem 'materialize-sass'](https://github.com/mkhairi/materialize-sass)
